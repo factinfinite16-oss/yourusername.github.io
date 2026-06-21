@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hello World - My First Website</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #1a1a2e;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .container { max-width: 600px; padding: 2rem; }
+
+    .tag {
+      font-size: 12px;
+      letter-spacing: 3px;
+      color: #7F77DD;
+      margin-bottom: 12px;
+    }
+
+    h1 { font-size: 48px; margin-bottom: 16px; }
+
+    p { font-size: 16px; color: #a0a0b0; line-height: 1.7; margin-bottom: 28px; }
+
+    button {
+      background: #7F77DD;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover { background: #534AB7; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p class="tag">WELCOME TO MY WEBSITE</p>
+    <h1>Hello, World! 👋</h1>
+    <p>My name is <strong style="color:white;">Your Name</strong>. 
+    This is my very first website!</p>
+    <button onclick="this.textContent='🎉 Thanks!'">Say Hello</button>
+  </div>
+</body>
+</html>
